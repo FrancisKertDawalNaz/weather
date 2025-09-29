@@ -1,48 +1,48 @@
-body{
-    background-color: #000B58;
+body {
+    background-color: #19183B;
     margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
 }
 
-.header{
-    padding: 50px;
+.header {
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 20px;
+    padding: 10px 50px;
     margin-top: 20px;
 }
 
-.rightside{
- display: flex;
- align-items: center;
- gap: 20px;
- background-color: #7A7A73;
- width: 10%;
- height: 40px;
- border-radius: 10px;
- justify-content: center;
+.rightside {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 10%;
+    height: 40px;
+    border-radius: 5px;
+    justify-content: center;
+    border: 1px solid white;
 }
 
-.right{
+.right {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.right label{
+.right label {
     color: white;
 }
 
-.text{
+.text {
     color: white;
     text-align: center;
     margin-top: 30px;
 }
 
-.wrapper{
+.wrapper {
     display: flex;
     justify-content: center;
     margin-top: 30px;
@@ -50,26 +50,30 @@ body{
     gap: 5%;
 }
 
-.search-box{
+.search-box {
     position: relative;
     width: 300px;
-    
+
 }
 
-.search-box input{
+.search-box input {
     width: 100%;
     padding: 10px 12px 10px 40px;
     border-radius: 5px;
-    border: none;
+    border: 1px solid #ccc;
     font-size: 16px;
-    background-color: #7A7A73;
+    color: white;
+    outline: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 5px 0 black;
+    font-family: poppins;
 }
 
-.search-box input::placeholder{
+.search-box input::placeholder {
     color: white;
 }
 
-.search-icon{
+.search-icon {
     position: absolute;
     left: 12px;
     top: 50%;
@@ -79,22 +83,85 @@ body{
     transform: translateY(-50%);
 }
 
-.submit .se{
+.submit .se {
     padding: 10px 20px;
     border-radius: 10px;
     background-color: #3396D3;
     border: none;
     color: white;
-    box-shadow: 0 5px 0 #7A7A73;
+    box-shadow: 0 5px 0 black;
+    font-family: poppins;
 }
 
-.submit .se:hover{
+
+.submit .se:hover {
     transform: translateY(2px);
-    box-shadow: 0 3px 0 #7A7A73;
+    box-shadow: 0 3px 0 black;
 }
 
-.submit .se:active{
+.submit .se:active {
     transform: scaleY(5px);
-    box-shadow: 0 3px 0 #7A7A73;
+    box-shadow: 0 3px 0 black;
 }
 
+
+.images .box{
+    margin-top: 25px;
+    display: flex;
+    margin: 0 auto;
+    padding: 50px;
+    text-align: center;
+    align-items: flex-start;
+}
+
+.images img {
+    max-width: 60%;
+    height: auto;
+    margin-right: 20px;
+}
+
+.rightbox{
+    justify-content: center;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 50px;
+    width: 20%;
+    height: 100vh;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.box{
+    position: relative;
+    display: inline-block;
+}
+
+.left-text{
+    position: absolute;
+    top: 130px;
+    left: 10%;
+    color: white;
+}
+
+.left-small-text{
+    position: absolute;
+    top: 200px;
+    left: 10%;
+    color: white;
+    font-size: 10px;
+}
+
+.img-right{
+    position: absolute;
+    width: 100px;
+    right: 55%;
+    top: 130px;
+}
+
+.big-text{
+    position: absolute;
+    right: 44%;
+    top: 30px;
+    color: white;
+    font-size: 100px;
+}
